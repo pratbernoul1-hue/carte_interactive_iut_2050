@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>L’IUT en 2050 — V3 : transformation amplifiée</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <main>
+    <header>
+      <div><small>IUT DE LANNION · 2050</small>
+        <h1>L’IUT en 2050</h1>
+        <p>Clique sur les numéros et transforme progressivement le campus.</p>
+      </div>
+      <div class="progress"><small>ESPACES DÉCOUVERTS</small><strong id="count" aria-live="polite">0 / 6</strong>
+        <div class="track"><i id="bar"></i></div>
+      </div>
+    </header>
+    <div id="map" class="map"><img class="base"
+        src="images/plan-actuel.jpg"
+        alt="Plan de l’IUT actuel, avec six zones à découvrir"></div>
+    <div class="legend"><span class="key"><i class="dot"></i> À découvrir <i class="dot green"></i> Transformé en
+        2050</span><button class="reset">Recommencer la visite</button></div>
+    <div class="message" hidden id="complete">Bravo ! Tu as découvert les six espaces du campus de 2050.</div>
+  </main>
+  <dialog id="detail"><button class="close" aria-label="Fermer">×</button><img id="photo" alt="">
+    <article><small id="number"></small>
+      <h2 id="name"></h2>
+      <p id="desc"></p><button class="back">Retour au plan</button>
+    </article>
+  </dialog>
+  <script src="script.js"></script>
+</body>
+
+</html>
